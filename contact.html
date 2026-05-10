@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Contact ClearCalc — Get in Touch</title>
+<meta name="description" content="Contact the ClearCalc team with questions, feedback, or suggestions about our free financial calculators. We read every message.">
+<meta name="keywords" content="contact clearcalc, financial calculator support, clearcalc feedback">
+<link rel="canonical" href="https://clearcalc.app/contact.html">
+<meta property="og:title" content="Contact ClearCalc"><meta property="og:url" content="https://clearcalc.app/contact.html"><meta property="og:type" content="website"><meta property="og:site_name" content="ClearCalc">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Contact ClearCalc">
+<link rel="alternate" hreflang="en" href="https://clearcalc.app/contact.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="css/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX',{anonymize_ip:true});</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://clearcalc.app/"},{"@type":"ListItem","position":2,"name":"Contact","item":"https://clearcalc.app/contact.html"}]}</script>
+</head>
+<body>
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo"><span class="nav__logo-mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M8 3v10" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span>ClearCalc</a>
+    <ul class="nav__links"><li><a href="budget-calculator.html">Budget</a></li><li><a href="savings-goal-calculator.html">Savings</a></li><li><a href="loan-calculator.html">Loan</a></li><li><a href="compound-interest-calculator.html">Compound Interest</a></li></ul>
+    <button class="nav__burger" id="nav-burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="nav__mobile" id="nav-mobile"><a href="index.html">🏠 Home</a><a href="budget-calculator.html">💰 Budget</a><a href="savings-goal-calculator.html">🎯 Savings</a><a href="loan-calculator.html">🏦 Loan</a><a href="compound-interest-calculator.html">📈 Compound Interest</a></div>
+
+<div class="page-hero">
+  <div class="page-hero__inner">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="breadcrumb__sep">›</span><span>Contact</span></nav>
+    <div class="page-hero__label">Get in Touch</div>
+    <h1 class="page-hero__title">Contact Us</h1>
+    <p class="page-hero__desc">Questions, feedback, or bug reports — we read every message and typically reply within 1–2 business days.</p>
+  </div>
+</div>
+
+<main>
+  <div class="section"><div class="container--narrow">
+
+    <!-- IMPORTANT: Replace YOUR_FORM_ID below with your Formspree form ID -->
+    <!-- Sign up free at https://formspree.io — then replace YOUR_FORM_ID -->
+    <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" id="contact-form" aria-label="Contact form" novalidate>
+
+      <div class="form-group">
+        <label for="contact-name">Your Name</label>
+        <input type="text" id="contact-name" name="name" placeholder="Jane Smith" required autocomplete="name" aria-required="true">
+      </div>
+
+      <div class="form-group">
+        <label for="contact-email">Email Address</label>
+        <input type="email" id="contact-email" name="email" placeholder="jane@example.com" required autocomplete="email" aria-required="true">
+        <div class="hint">We'll only use this to reply to your message.</div>
+      </div>
+
+      <div class="form-group">
+        <label for="contact-subject">Subject</label>
+        <select id="contact-subject" name="subject" aria-label="Message subject">
+          <option value="">Select a topic…</option>
+          <option value="feedback">General Feedback</option>
+          <option value="bug">Calculator Bug / Error</option>
+          <option value="feature">Feature Request</option>
+          <option value="business">Business / Partnership</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="contact-message">Message</label>
+        <textarea id="contact-message" name="message" placeholder="Tell us what's on your mind…" required aria-required="true"></textarea>
+      </div>
+
+      <!-- Honeypot spam prevention -->
+      <input type="text" name="_gotcha" style="display:none" tabindex="-1" aria-hidden="true">
+      <input type="hidden" name="_subject" value="New ClearCalc Contact Form Submission">
+
+      <button type="submit" class="btn btn--primary" style="width:100%;justify-content:center;padding:14px" id="submit-btn">
+        Send Message →
+      </button>
+
+      <div id="form-success" style="display:none;margin-top:16px;background:#D1FAE5;border:1px solid #6EE7B7;border-radius:8px;padding:14px 18px;color:#065F46;font-weight:600;font-size:15px">
+        ✅ Message sent! We'll get back to you within 1–2 business days.
+      </div>
+      <div id="form-error" style="display:none;margin-top:16px;background:#FEE2E2;border:1px solid #FCA5A5;border-radius:8px;padding:14px 18px;color:#991B1B;font-size:14px">
+        ⚠️ Something went wrong. Please try again or email us directly at <a href="mailto:hello@clearcalc.app" style="color:#991B1B">hello@clearcalc.app</a>
+      </div>
+    </form>
+
+    <div style="margin-top:32px;padding:20px;background:var(--bg-subtle);border-radius:var(--radius);text-align:center">
+      <p style="font-size:14px;color:var(--text-2)">Prefer email? Reach us directly at <a href="mailto:hello@clearcalc.app" style="font-weight:600">hello@clearcalc.app</a></p>
+    </div>
+
+  </div></div>
+</main>
+
+<footer class="footer" role="contentinfo"><div class="container"><div class="footer__inner"><div class="footer__brand"><a href="index.html" class="nav__logo" style="display:inline-flex"><span class="nav__logo-mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M8 3v10" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span>ClearCalc</a><p>Free financial calculators for everyone.</p></div><div class="footer__col"><h4>Calculators</h4><ul><li><a href="budget-calculator.html">Budget</a></li><li><a href="savings-goal-calculator.html">Savings Goal</a></li><li><a href="loan-calculator.html">Loan</a></li><li><a href="compound-interest-calculator.html">Compound Interest</a></li></ul></div><div class="footer__col"><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div><div class="footer__col"><h4>Legal</h4><ul><li><a href="privacy-policy.html">Privacy Policy</a></li></ul></div></div><div class="footer__bottom"><span>© 2025 ClearCalc. Not financial advice.</span><span><a href="privacy-policy.html">Privacy</a></span></div></div></footer>
+
+<script src="js/main.js" defer></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var form = document.getElementById('contact-form');
+  var btn  = document.getElementById('submit-btn');
+  var ok   = document.getElementById('form-success');
+  var err  = document.getElementById('form-error');
+  if (!form) return;
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    btn.textContent = 'Sending…';
+    btn.disabled = true;
+    fetch(form.action, {
+      method: 'POST',
+      body: new FormData(form),
+      headers: { 'Accept': 'application/json' }
+    }).then(function (r) {
+      if (r.ok) { ok.style.display = 'block'; form.reset(); window.gaEvent('cta_clicked', { action: 'contact_form_submit' }); }
+      else { err.style.display = 'block'; }
+    }).catch(function () { err.style.display = 'block'; })
+    .finally(function () { btn.textContent = 'Send Message →'; btn.disabled = false; });
+  });
+});
+</script>
+</body></html>

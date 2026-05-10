@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Block service worker and config files from indexing
+Disallow: /sw.js
+Disallow: /vercel.json
+
+# Sitemap location
+Sitemap: https://clearcalc.app/sitemap.xml

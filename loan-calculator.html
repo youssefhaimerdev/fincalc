@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Free Loan Calculator — Monthly Payment & Amortization Schedule</title>
+<meta name="description" content="Free loan calculator. Calculate monthly payments, total interest, and view a full amortization schedule for any loan or mortgage. Instant results, no sign-up needed.">
+<meta name="keywords" content="loan calculator, mortgage calculator, monthly payment calculator, amortization schedule, loan payment calculator, interest calculator, car loan calculator">
+<link rel="canonical" href="https://clearcalc.app/loan-calculator.html">
+<meta property="og:title" content="Free Loan Calculator — Monthly Payment & Full Amortization">
+<meta property="og:description" content="Calculate monthly payments and total interest for any loan. Includes full amortization schedule. Free and instant.">
+<meta property="og:url" content="https://clearcalc.app/loan-calculator.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ClearCalc">
+<meta property="og:image" content="https://clearcalc.app/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Loan Calculator — Monthly Payment & Amortization">
+<meta name="twitter:description" content="Calculate monthly payments, total interest, and see the full amortization schedule for any loan.">
+<link rel="alternate" hreflang="en" href="https://clearcalc.app/loan-calculator.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX',{anonymize_ip:true});</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"ClearCalc Loan Calculator","url":"https://clearcalc.app/loan-calculator.html","description":"Free loan and mortgage calculator. Calculate monthly payments, total interest paid, and view a complete amortization schedule.","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is a monthly loan payment calculated?","acceptedAnswer":{"@type":"Answer","text":"Monthly payment = P × [r(1+r)^n] / [(1+r)^n - 1], where P is the principal, r is the monthly interest rate (annual rate ÷ 12), and n is the total number of payments. Our loan calculator applies this formula automatically."}},{"@type":"Question","name":"What is an amortization schedule?","acceptedAnswer":{"@type":"Answer","text":"An amortization schedule is a complete table of loan payments showing how each payment is split between principal and interest over the life of the loan. Early payments are mostly interest; later payments are mostly principal."}},{"@type":"Question","name":"How do I reduce the total interest I pay on a loan?","acceptedAnswer":{"@type":"Answer","text":"Make extra principal payments when possible, refinance to a lower interest rate, choose a shorter loan term, or make biweekly instead of monthly payments. Even small extra payments early in the loan significantly reduce total interest."}},{"@type":"Question","name":"What is a good interest rate for a personal loan?","acceptedAnswer":{"@type":"Answer","text":"As of 2025, personal loan rates typically range from 7% to 36% APR depending on credit score. Mortgage rates range from about 6–8%. Car loan rates range from 5–15%. Rates below 10% are generally considered favorable for personal loans."}},{"@type":"Question","name":"Should I choose a shorter or longer loan term?","acceptedAnswer":{"@type":"Answer","text":"Shorter terms mean higher monthly payments but significantly less total interest. Longer terms reduce monthly payments but dramatically increase total interest paid. Use our loan calculator to compare scenarios side by side."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://clearcalc.app/"},{"@type":"ListItem","position":2,"name":"Loan Calculator","item":"https://clearcalc.app/loan-calculator.html"}]}</script>
+</head>
+<body>
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo"><span class="nav__logo-mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M8 3v10" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span>ClearCalc</a>
+    <ul class="nav__links">
+      <li><a href="budget-calculator.html">Budget</a></li>
+      <li><a href="savings-goal-calculator.html">Savings</a></li>
+      <li><a href="loan-calculator.html">Loan</a></li>
+      <li><a href="compound-interest-calculator.html">Compound Interest</a></li>
+    </ul>
+    <button class="nav__burger" id="nav-burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="nav__mobile" id="nav-mobile">
+  <a href="index.html">🏠 Home</a>
+  <a href="budget-calculator.html">💰 Budget Calculator</a>
+  <a href="savings-goal-calculator.html">🎯 Savings Goal</a>
+  <a href="loan-calculator.html">🏦 Loan Calculator</a>
+  <a href="compound-interest-calculator.html">📈 Compound Interest</a>
+</div>
+
+<div class="page-hero">
+  <div class="page-hero__inner">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="breadcrumb__sep">›</span><span>Loan Calculator</span></nav>
+    <div class="page-hero__label">Free Tool</div>
+    <h1 class="page-hero__title">Loan Calculator</h1>
+    <p class="page-hero__desc">Calculate monthly payments, total interest, and get a full amortization schedule for any loan or mortgage.</p>
+  </div>
+</div>
+
+<main class="calc-page">
+  <div class="container">
+    <!-- AD UNIT: leaderboard 728x90 -->
+    <div class="ad-wrap"><div class="ad-placeholder ad--leaderboard" aria-hidden="true">728 × 90 — Header Leaderboard Ad</div></div>
+
+    <div class="seo-intro">
+      <p>A <strong>loan calculator</strong> is an essential tool before you borrow money. Whether you're planning a mortgage, auto loan, personal loan, or student loan, understanding your monthly payment and total interest cost upfront prevents expensive surprises. This free <strong>loan payment calculator</strong> uses the standard amortization formula to give you precise figures the moment you enter your numbers — no submission required.</p>
+      <p>Our <strong>loan calculator</strong> shows your monthly payment, total amount paid over the life of the loan, and total interest charged. It also generates a complete month-by-month amortization schedule so you can see exactly how each payment breaks down between principal and interest reduction. Use it to compare different loan scenarios and find the most cost-effective option for your situation.</p>
+    </div>
+
+    <div class="calc-layout">
+      <div class="calc-main">
+        <div class="calc-card">
+          <div class="calc-card__header"><h2>Loan Payment Calculator</h2><p>Works for mortgages, auto, personal, and student loans</p></div>
+          <div class="calc-card__body">
+            <div class="form-group">
+              <label for="loan-amount">Loan Amount</label>
+              <div class="input-wrap has-prefix"><span class="input-prefix">$</span>
+              <input type="number" id="loan-amount" value="25000" min="0" step="1000" aria-label="Loan amount"></div>
+            </div>
+            <div class="form-group">
+              <label for="loan-rate">Annual Interest Rate: <strong id="loan-rate-display">6.50%</strong></label>
+              <input type="range" id="loan-rate" min="0.5" max="30" step="0.25" value="6.5" aria-label="Annual interest rate">
+              <div class="range-labels"><span>0.5%</span><span>10%</span><span>20%</span><span>30%</span></div>
+            </div>
+            <div class="form-group">
+              <label for="loan-term">Loan Term</label>
+              <div class="interval-row" style="display:flex;gap:10px">
+                <input type="number" id="loan-term" value="5" min="1" max="50" step="1" style="flex:1" aria-label="Loan term">
+                <select id="term-unit" style="width:120px;padding:10px 12px;border:1.5px solid var(--border);border-radius:var(--radius-sm);font-family:var(--font-body);font-size:14px;background:var(--bg-card);color:var(--text)" aria-label="Term unit">
+                  <option value="years" selected>Years</option>
+                  <option value="months">Months</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="results" role="region" aria-live="polite" aria-label="Loan results">
+              <div class="results__title">Loan Summary</div>
+              <div class="result-grid">
+                <div class="result-item result-full"><div class="result-label">Monthly Payment</div><div class="result-value highlight" id="res-payment" style="font-size:36px">—</div></div>
+                <div class="results-divider" style="grid-column:1/-1"></div>
+                <div class="result-item"><div class="result-label">Loan Principal</div><div class="result-value" id="res-principal">—</div></div>
+                <div class="result-item"><div class="result-label">Total Paid</div><div class="result-value" id="res-total-paid">—</div></div>
+                <div class="result-item result-full"><div class="result-label">Total Interest</div><div class="result-value danger" id="res-total-interest">—</div></div>
+              </div>
+            </div>
+
+            <div class="chart-wrap"><canvas id="loan-chart" aria-label="Loan principal vs interest chart"></canvas></div>
+          </div>
+        </div>
+
+        <!-- Amortization Table -->
+        <div style="margin-top:28px">
+          <h2 style="font-family:var(--font-head);font-size:20px;font-weight:700;margin-bottom:12px">Amortization Schedule</h2>
+          <div class="table-wrap">
+            <table class="amort-table" role="table" aria-label="Amortization schedule">
+              <thead><tr><th>Period</th><th>Payment</th><th>Principal</th><th>Interest</th><th>Balance</th></tr></thead>
+              <tbody id="amort-body"></tbody>
+            </table>
+          </div>
+          <button id="show-all-btn" class="btn btn--outline btn--sm mt-16" style="display:none" aria-label="Show full amortization schedule">Show All Months</button>
+        </div>
+
+        <div class="cta-strip">
+          <h3>Understand the true cost of borrowing.</h3>
+          <p>Once you know your loan cost, build a budget to manage it.</p>
+          <div class="cta-strip-btns">
+            <a href="budget-calculator.html">💰 Budget Calculator</a>
+            <a href="savings-goal-calculator.html">🎯 Savings Goal</a>
+            <a href="compound-interest-calculator.html">📈 Compound Interest</a>
+          </div>
+        </div>
+      </div>
+
+      <aside class="calc-sidebar">
+        <!-- AD UNIT: sidebar 300x600 -->
+        <div class="ad-placeholder ad--sidebar" style="position:sticky;top:88px" aria-hidden="true">300 × 600 — Sidebar Ad</div>
+      </aside>
+    </div>
+
+    <!-- AD UNIT: in-content rectangle 336x280 -->
+    <div class="ad-wrap"><div class="ad-placeholder ad--rect" aria-hidden="true">336 × 280 — In-Content Ad</div></div>
+
+    <section class="section--tight" aria-labelledby="faq-heading">
+      <h2 id="faq-heading" style="font-family:var(--font-head);font-size:26px;font-weight:700;margin-bottom:24px">Loan Calculator FAQ</h2>
+      <div>
+        <div class="faq-item"><button class="faq-question" aria-expanded="false">How is a monthly loan payment calculated?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">The formula is: M = P × [r(1+r)^n] / [(1+r)^n − 1], where P = principal, r = monthly rate (annual rate ÷ 12), and n = total payments. Early payments are mostly interest; later payments are mostly principal — this is amortization.</div></div></div>
+        <div class="faq-item"><button class="faq-question" aria-expanded="false">What is an amortization schedule?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">A complete table showing every payment over the loan's life, with each row splitting the payment into principal paid, interest charged, and remaining balance. It shows how your debt decreases month by month until payoff.</div></div></div>
+        <div class="faq-item"><button class="faq-question" aria-expanded="false">How do I pay less interest on a loan?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">Make extra principal payments, especially early in the loan when the interest-to-principal ratio is highest. Even one extra payment per year can save thousands and shorten the loan term significantly. Refinancing to a lower rate is also highly effective.</div></div></div>
+        <div class="faq-item"><button class="faq-question" aria-expanded="false">Should I choose a shorter or longer loan term?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">Shorter terms mean higher monthly payments but far less total interest. A 15-year mortgage vs. 30-year on a $300K loan at 7% saves roughly $200,000 in interest — but the monthly payment is ~$900 higher. Use this calculator to compare.</div></div></div>
+        <div class="faq-item"><button class="faq-question" aria-expanded="false">What is a good interest rate for a loan?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">It depends on the loan type and your credit score. Mortgages typically range 6–8%, car loans 5–10%, personal loans 7–20%, and student loans 5–8%. Any rate above 15% should be paid off aggressively before investing.</div></div></div>
+      </div>
+    </section>
+
+    <!-- AD UNIT: footer banner 728x90 -->
+    <div class="ad-wrap"><div class="ad-placeholder ad--footer" aria-hidden="true">728 × 90 — Footer Banner Ad</div></div>
+  </div>
+</main>
+
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__inner">
+      <div class="footer__brand"><a href="index.html" class="nav__logo" style="display:inline-flex"><span class="nav__logo-mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M8 3v10" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span>ClearCalc</a><p>Free financial calculators for budgeting, savings, loans, and investment planning.</p></div>
+      <div class="footer__col"><h4>Calculators</h4><ul><li><a href="budget-calculator.html">Budget Calculator</a></li><li><a href="savings-goal-calculator.html">Savings Goal</a></li><li><a href="loan-calculator.html">Loan Calculator</a></li><li><a href="compound-interest-calculator.html">Compound Interest</a></li></ul></div>
+      <div class="footer__col"><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer__col"><h4>Legal</h4><ul><li><a href="privacy-policy.html">Privacy Policy</a></li></ul></div>
+    </div>
+    <div class="footer__bottom"><span>© 2025 ClearCalc. Not financial advice.</span><span><a href="privacy-policy.html">Privacy</a> · <a href="about.html">About</a></span></div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/loan.js" defer></script>
+</body>
+</html>

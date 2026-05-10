@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Free Budget Calculator — Monthly Budget Planner & Savings Rate Tool</title>
+<meta name="description" content="Free monthly budget calculator. Enter your income and expenses to instantly see your savings rate, spending breakdown, and personalized money tips. No sign-up needed.">
+<meta name="keywords" content="budget calculator, monthly budget planner, savings rate calculator, income expense calculator, personal budget tool, free budget planner">
+<link rel="canonical" href="https://clearcalc.app/budget-calculator.html">
+<meta property="og:title" content="Free Monthly Budget Calculator — Track Income & Expenses">
+<meta property="og:description" content="Instantly calculate your savings rate and spending breakdown. Free monthly budget planner with real-time results.">
+<meta property="og:url" content="https://clearcalc.app/budget-calculator.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ClearCalc">
+<meta property="og:image" content="https://clearcalc.app/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Monthly Budget Calculator">
+<meta name="twitter:description" content="Track income vs. expenses and calculate your savings rate instantly.">
+<link rel="alternate" hreflang="en" href="https://clearcalc.app/budget-calculator.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX',{anonymize_ip:true});</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"ClearCalc Budget Calculator","url":"https://clearcalc.app/budget-calculator.html","description":"Free monthly budget calculator that tracks income vs. expenses and calculates your savings rate in real time.","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a good savings rate?","acceptedAnswer":{"@type":"Answer","text":"Financial experts recommend saving at least 20% of your after-tax income — the 50/30/20 rule. 50% for needs, 30% for wants, and 20% for savings and debt repayment."}},{"@type":"Question","name":"How do I calculate my monthly budget?","acceptedAnswer":{"@type":"Answer","text":"Add up all monthly income sources, then subtract all fixed and variable expenses. The remainder is your potential savings. Our budget calculator does this automatically as you type."}},{"@type":"Question","name":"What expenses should I include in my budget?","acceptedAnswer":{"@type":"Answer","text":"Include all fixed expenses (rent, insurance, loan payments) and variable expenses (groceries, utilities, entertainment, dining, subscriptions). Don't forget irregular annual expenses divided by 12."}},{"@type":"Question","name":"How do I increase my savings rate?","acceptedAnswer":{"@type":"Answer","text":"The fastest ways to increase savings rate are: reduce housing costs (largest expense for most people), eliminate or reduce subscription services, meal prep instead of dining out, and automate savings transfers on payday."}},{"@type":"Question","name":"What is the 50/30/20 budget rule?","acceptedAnswer":{"@type":"Answer","text":"The 50/30/20 rule splits after-tax income into three categories: 50% for needs (rent, groceries, utilities), 30% for wants (entertainment, dining, hobbies), and 20% for savings and debt repayment."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://clearcalc.app/"},{"@type":"ListItem","position":2,"name":"Budget Calculator","item":"https://clearcalc.app/budget-calculator.html"}]}</script>
+</head>
+<body>
+
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo">
+      <span class="nav__logo-mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M8 3v10" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span>ClearCalc
+    </a>
+    <ul class="nav__links">
+      <li><a href="budget-calculator.html">Budget</a></li>
+      <li><a href="savings-goal-calculator.html">Savings</a></li>
+      <li><a href="loan-calculator.html">Loan</a></li>
+      <li><a href="compound-interest-calculator.html">Compound Interest</a></li>
+    </ul>
+    <button class="nav__burger" id="nav-burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="nav__mobile" id="nav-mobile">
+  <a href="index.html">🏠 Home</a>
+  <a href="budget-calculator.html">💰 Budget Calculator</a>
+  <a href="savings-goal-calculator.html">🎯 Savings Goal</a>
+  <a href="loan-calculator.html">🏦 Loan Calculator</a>
+  <a href="compound-interest-calculator.html">📈 Compound Interest</a>
+</div>
+
+<div class="page-hero">
+  <div class="page-hero__inner">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a><span class="breadcrumb__sep">›</span><span>Budget Calculator</span>
+    </nav>
+    <div class="page-hero__label">Free Tool</div>
+    <h1 class="page-hero__title">Monthly Budget Calculator</h1>
+    <p class="page-hero__desc">Track your income and expenses, calculate your savings rate, and get instant tips to improve your financial health.</p>
+  </div>
+</div>
+
+<main class="calc-page">
+  <div class="container">
+    <!-- AD: header leaderboard -->
+    <!-- AD UNIT: leaderboard 728x90 -->
+    <div class="ad-wrap"><div class="ad-placeholder ad--leaderboard" aria-hidden="true">728 × 90 — Header Leaderboard Ad</div></div>
+
+    <!-- SEO intro -->
+    <div class="seo-intro">
+      <p>A <strong>budget calculator</strong> is the foundation of any solid financial plan. By comparing your monthly income against your total expenses, a budget calculator instantly shows your <strong>savings rate</strong> — the single most important number in personal finance. Financial experts agree that tracking your budget is the first step toward building wealth, paying off debt, and achieving financial independence.</p>
+      <p>ClearCalc's free <strong>monthly budget calculator</strong> updates in real time as you type. Add any number of expense categories, adjust your income, and watch your savings rate respond instantly. Whether you're building your first budget or optimizing an existing one, this tool gives you a clear picture of where your money goes — and where it could go instead.</p>
+    </div>
+
+    <div class="calc-layout">
+      <!-- Calculator -->
+      <div class="calc-main">
+        <div class="calc-card">
+          <div class="calc-card__header">
+            <h2>Monthly Budget Planner</h2>
+            <p>Enter your income and expenses below</p>
+          </div>
+          <div class="calc-card__body">
+            <!-- Income -->
+            <div class="form-group">
+              <label for="monthly-income">Monthly Take-Home Income</label>
+              <div class="input-wrap has-prefix">
+                <span class="input-prefix">$</span>
+                <input type="number" id="monthly-income" value="5000" min="0" step="100" aria-label="Monthly income in dollars">
+              </div>
+              <div class="hint">Enter your net income after taxes</div>
+            </div>
+
+            <!-- Expenses -->
+            <div class="form-group">
+              <label>Monthly Expenses</label>
+              <div id="expense-list" class="expense-list" role="list" aria-label="Expense items"></div>
+              <button id="add-expense-row" class="btn-add-row" type="button" aria-label="Add expense row">+ Add Expense</button>
+            </div>
+
+            <!-- Results -->
+            <div class="results" role="region" aria-label="Budget results" aria-live="polite">
+              <div class="results__title">Your Budget Summary</div>
+              <div class="result-grid">
+                <div class="result-item">
+                  <div class="result-label">Monthly Income</div>
+                  <div class="result-value" id="res-income">$5,000</div>
+                </div>
+                <div class="result-item">
+                  <div class="result-label">Total Expenses</div>
+                  <div class="result-value" id="res-expenses">$0</div>
+                </div>
+                <div class="result-item result-full">
+                  <div class="result-label">Monthly Savings</div>
+                  <div class="result-value highlight" id="res-savings">$0</div>
+                </div>
+                <div class="result-item result-full">
+                  <div class="results-divider"></div>
+                  <div class="result-label">Savings Rate</div>
+                  <div class="result-value highlight" id="res-savings-pct" style="font-size:30px">0%</div>
+                  <div class="savings-bar-track" role="progressbar" aria-label="Savings rate bar">
+                    <div class="savings-bar-fill" id="savings-bar-fill" style="width:0%"></div>
+                  </div>
+                </div>
+                <div class="result-item result-full">
+                  <div id="res-message" style="font-size:13px;color:rgba(255,255,255,.75);margin-top:8px;min-height:20px"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA strip -->
+        <div class="cta-strip">
+          <h3>Know your savings rate. Now make it grow.</h3>
+          <p>Use our other calculators to put your savings to work.</p>
+          <div class="cta-strip-btns">
+            <a href="savings-goal-calculator.html" onclick="gaEvent('cta_clicked',{from:'budget',to:'savings'})">🎯 Savings Goal Calculator</a>
+            <a href="compound-interest-calculator.html" onclick="gaEvent('cta_clicked',{from:'budget',to:'compound'})">📈 Compound Interest Calculator</a>
+            <a href="loan-calculator.html" onclick="gaEvent('cta_clicked',{from:'budget',to:'loan'})">🏦 Loan Calculator</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sidebar -->
+      <aside class="calc-sidebar" aria-label="Sidebar">
+        <!-- AD UNIT: sidebar 300x600 -->
+        <div class="ad-placeholder ad--sidebar" style="position:sticky;top:88px" aria-hidden="true">300 × 600 — Sidebar Ad</div>
+      </aside>
+    </div>
+
+    <!-- AD: in-content -->
+    <!-- AD UNIT: in-content rectangle 336x280 -->
+    <div class="ad-wrap"><div class="ad-placeholder ad--rect" aria-hidden="true">336 × 280 — In-Content Ad</div></div>
+
+    <!-- FAQ -->
+    <section class="section--tight" aria-labelledby="faq-heading">
+      <h2 id="faq-heading" style="font-family:var(--font-head);font-size:26px;font-weight:700;margin-bottom:24px">Frequently Asked Questions</h2>
+      <div role="list">
+        <div class="faq-item" role="listitem"><button class="faq-question" aria-expanded="false">What is a good savings rate?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">Financial experts recommend saving at least 20% of your after-tax income using the 50/30/20 rule: 50% for needs, 30% for wants, and 20% for savings. If you're aiming for early retirement (FIRE), savers often target 40–60%.</div></div></div>
+        <div class="faq-item" role="listitem"><button class="faq-question" aria-expanded="false">How do I calculate my monthly budget?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">Add up all monthly income sources (after tax), then list every expense — fixed (rent, loan payments) and variable (groceries, subscriptions, entertainment). Subtract total expenses from income. The remainder is your savings capacity.</div></div></div>
+        <div class="faq-item" role="listitem"><button class="faq-question" aria-expanded="false">What expenses should I include?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">Include all fixed costs (rent/mortgage, car payment, insurance, subscriptions) and variable costs (groceries, gas, dining, clothing, entertainment). For annual expenses like car registration or travel, divide by 12 to get a monthly figure.</div></div></div>
+        <div class="faq-item" role="listitem"><button class="faq-question" aria-expanded="false">How can I increase my savings rate fast?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">The highest-impact moves are: (1) reduce housing costs if they exceed 30% of income, (2) cancel unused subscriptions, (3) meal prep to cut food costs, (4) refinance high-interest debt, and (5) automate savings transfers on payday before you can spend.</div></div></div>
+        <div class="faq-item" role="listitem"><button class="faq-question" aria-expanded="false">What is the 50/30/20 budget rule?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">The 50/30/20 rule is a simple budgeting framework: allocate 50% of take-home pay to needs (rent, groceries, utilities), 30% to wants (dining out, subscriptions, hobbies), and 20% to savings and debt repayment above minimums.</div></div></div>
+      </div>
+    </section>
+
+    <!-- AD: footer -->
+    <!-- AD UNIT: footer banner 728x90 -->
+    <div class="ad-wrap"><div class="ad-placeholder ad--footer" aria-hidden="true">728 × 90 — Footer Banner Ad</div></div>
+  </div>
+</main>
+
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="nav__logo" style="display:inline-flex"><span class="nav__logo-mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M8 3v10" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span>ClearCalc</a>
+        <p>Free financial calculators for budgeting, savings, loans, and investment planning.</p>
+      </div>
+      <div class="footer__col"><h4>Calculators</h4><ul>
+        <li><a href="budget-calculator.html">Budget Calculator</a></li>
+        <li><a href="savings-goal-calculator.html">Savings Goal</a></li>
+        <li><a href="loan-calculator.html">Loan Calculator</a></li>
+        <li><a href="compound-interest-calculator.html">Compound Interest</a></li>
+      </ul></div>
+      <div class="footer__col"><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer__col"><h4>Legal</h4><ul><li><a href="privacy-policy.html">Privacy Policy</a></li></ul></div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2025 ClearCalc. Not financial advice.</span>
+      <span><a href="privacy-policy.html">Privacy</a> · <a href="about.html">About</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+<script src="js/budget.js" defer></script>
+</body>
+</html>

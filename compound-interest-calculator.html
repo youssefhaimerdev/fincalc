@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Free Compound Interest Calculator — Investment Growth Over Time</title>
+<meta name="description" content="Free compound interest calculator. See how investments grow over time with compounding. Add monthly contributions, adjust frequency, and visualize growth with an interactive chart.">
+<meta name="keywords" content="compound interest calculator, investment calculator, compound growth calculator, interest calculator, wealth calculator, investment growth chart, compound interest formula">
+<link rel="canonical" href="https://clearcalc.app/compound-interest-calculator.html">
+<meta property="og:title" content="Free Compound Interest Calculator — See Your Money Grow">
+<meta property="og:description" content="Calculate compound interest with monthly contributions. Interactive growth chart shows the power of compounding over time.">
+<meta property="og:url" content="https://clearcalc.app/compound-interest-calculator.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ClearCalc">
+<meta property="og:image" content="https://clearcalc.app/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Compound Interest Calculator">
+<meta name="twitter:description" content="See how compound interest grows your money over time. Free, interactive, with chart.">
+<link rel="alternate" hreflang="en" href="https://clearcalc.app/compound-interest-calculator.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX',{anonymize_ip:true});</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"ClearCalc Compound Interest Calculator","url":"https://clearcalc.app/compound-interest-calculator.html","description":"Free compound interest calculator with interactive chart. Shows investment growth over time including monthly contributions and compound frequency options.","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is compound interest?","acceptedAnswer":{"@type":"Answer","text":"Compound interest is interest calculated on both the initial principal and the accumulated interest from previous periods. Unlike simple interest, compounding means your interest also earns interest — causing exponential growth over time."}},{"@type":"Question","name":"How is compound interest calculated?","acceptedAnswer":{"@type":"Answer","text":"The formula is A = P(1 + r/n)^(nt), where A is the final amount, P is the principal, r is the annual interest rate, n is the compounding frequency per year, and t is the time in years."}},{"@type":"Question","name":"How often does compound interest compound?","acceptedAnswer":{"@type":"Answer","text":"Common compounding frequencies are annually (once per year), quarterly (4×/year), monthly (12×/year), and daily (365×/year). More frequent compounding produces slightly higher returns. Most savings accounts compound monthly or daily."}},{"@type":"Question","name":"What is the Rule of 72?","acceptedAnswer":{"@type":"Answer","text":"The Rule of 72 estimates how long it takes money to double: divide 72 by the annual interest rate. At 6%, money doubles in approximately 12 years. At 8%, it doubles in about 9 years. It's a quick mental math shortcut for compound growth."}},{"@type":"Question","name":"What return rate should I use for stock market investments?","acceptedAnswer":{"@type":"Answer","text":"The S&P 500 has historically returned approximately 10% annually before inflation, or about 7% after inflation. For conservative projections, financial planners often use 6–7%. Higher rates like 10% are possible but not guaranteed — markets fluctuate significantly year to year."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://clearcalc.app/"},{"@type":"ListItem","position":2,"name":"Compound Interest Calculator","item":"https://clearcalc.app/compound-interest-calculator.html"}]}</script>
+</head>
+<body>
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo"><span class="nav__logo-mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M8 3v10" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span>ClearCalc</a>
+    <ul class="nav__links">
+      <li><a href="budget-calculator.html">Budget</a></li>
+      <li><a href="savings-goal-calculator.html">Savings</a></li>
+      <li><a href="loan-calculator.html">Loan</a></li>
+      <li><a href="compound-interest-calculator.html">Compound Interest</a></li>
+    </ul>
+    <button class="nav__burger" id="nav-burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="nav__mobile" id="nav-mobile">
+  <a href="index.html">🏠 Home</a>
+  <a href="budget-calculator.html">💰 Budget Calculator</a>
+  <a href="savings-goal-calculator.html">🎯 Savings Goal</a>
+  <a href="loan-calculator.html">🏦 Loan Calculator</a>
+  <a href="compound-interest-calculator.html">📈 Compound Interest</a>
+</div>
+
+<div class="page-hero">
+  <div class="page-hero__inner">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="breadcrumb__sep">›</span><span>Compound Interest Calculator</span></nav>
+    <div class="page-hero__label">Free Tool</div>
+    <h1 class="page-hero__title">Compound Interest Calculator</h1>
+    <p class="page-hero__desc">See the full power of compounding — with monthly contributions, adjustable frequency, and an interactive growth chart.</p>
+  </div>
+</div>
+
+<main class="calc-page">
+  <div class="container">
+    <!-- AD UNIT: leaderboard 728x90 -->
+    <div class="ad-wrap"><div class="ad-placeholder ad--leaderboard" aria-hidden="true">728 × 90 — Header Leaderboard Ad</div></div>
+
+    <div class="seo-intro">
+      <p>Albert Einstein allegedly called <strong>compound interest</strong> the eighth wonder of the world — and the math backs it up. A <strong>compound interest calculator</strong> reveals how dramatically money grows when interest earns interest. Unlike simple interest, compounding produces exponential growth: the longer your time horizon, the more powerful the effect. Even modest monthly contributions, left to compound for decades, can produce life-changing wealth.</p>
+      <p>This free <strong>compound interest calculator</strong> lets you model any investment scenario: adjust the initial deposit, annual return rate, time horizon, compounding frequency, and monthly contributions. The interactive chart switches between a growth view (showing your balance vs. a no-interest baseline) and a breakdown view (showing exactly how much came from deposits vs. interest). Use it to visualize the impact of starting earlier, contributing more, or finding a higher-yield account.</p>
+    </div>
+
+    <div class="calc-layout">
+      <div class="calc-main">
+        <div class="calc-card">
+          <div class="calc-card__header"><h2>Compound Interest Calculator</h2><p>Model any investment with contributions and compounding</p></div>
+          <div class="calc-card__body">
+            <div class="form-group">
+              <label for="ci-principal">Initial Deposit</label>
+              <div class="input-wrap has-prefix"><span class="input-prefix">$</span>
+              <input type="number" id="ci-principal" value="10000" min="0" step="500" aria-label="Initial deposit"></div>
+            </div>
+            <div class="form-group">
+              <label for="ci-monthly">Monthly Contribution</label>
+              <div class="input-wrap has-prefix"><span class="input-prefix">$</span>
+              <input type="number" id="ci-monthly" value="300" min="0" step="50" aria-label="Monthly contribution"></div>
+            </div>
+            <div class="form-group">
+              <label for="ci-rate">Annual Interest Rate: <strong id="ci-rate-display">7.0%</strong></label>
+              <input type="range" id="ci-rate" min="0.5" max="20" step="0.5" value="7" aria-label="Annual interest rate">
+              <div class="range-labels"><span>0.5%</span><span>5%</span><span>10%</span><span>20%</span></div>
+            </div>
+            <div class="form-group">
+              <label for="ci-years">Time Period: <strong id="ci-years-display">20 yrs</strong></label>
+              <input type="range" id="ci-years" min="1" max="50" step="1" value="20" aria-label="Investment period in years">
+              <div class="range-labels"><span>1 yr</span><span>10 yr</span><span>25 yr</span><span>50 yr</span></div>
+            </div>
+            <div class="form-group">
+              <label for="ci-compound">Compound Frequency</label>
+              <select id="ci-compound" aria-label="Compounding frequency">
+                <option value="365">Daily</option>
+                <option value="12" selected>Monthly</option>
+                <option value="4">Quarterly</option>
+                <option value="1">Annually</option>
+              </select>
+            </div>
+
+            <div class="results" role="region" aria-live="polite" aria-label="Compound interest results">
+              <div class="results__title">Investment Projection</div>
+              <div class="result-grid">
+                <div class="result-item result-full"><div class="result-label">Future Value</div><div class="result-value highlight" id="res-future-value" style="font-size:36px">—</div></div>
+                <div class="results-divider" style="grid-column:1/-1"></div>
+                <div class="result-item"><div class="result-label">Total Contributions</div><div class="result-value" id="res-total-contributions">—</div></div>
+                <div class="result-item"><div class="result-label">Interest Earned</div><div class="result-value highlight" id="res-total-interest">—</div></div>
+                <div class="result-item result-full"><div class="result-label">Money Multiplier</div><div class="result-value" id="res-multiplier" style="color:var(--emerald-l)">—</div></div>
+              </div>
+            </div>
+
+            <!-- Chart tabs -->
+            <div class="tabs mt-16">
+              <button class="tab-btn active" data-mode="growth">Growth Chart</button>
+              <button class="tab-btn" data-mode="breakdown">Breakdown</button>
+            </div>
+            <div class="chart-wrap"><canvas id="compound-chart" aria-label="Compound interest growth chart"></canvas></div>
+          </div>
+        </div>
+
+        <div class="cta-strip">
+          <h3>Now set a goal for this money.</h3>
+          <p>Use our savings goal calculator to plan how to get there.</p>
+          <div class="cta-strip-btns">
+            <a href="savings-goal-calculator.html">🎯 Savings Goal Calculator</a>
+            <a href="budget-calculator.html">💰 Budget Calculator</a>
+            <a href="loan-calculator.html">🏦 Loan Calculator</a>
+          </div>
+        </div>
+      </div>
+
+      <aside class="calc-sidebar">
+        <!-- AD UNIT: sidebar 300x600 -->
+        <div class="ad-placeholder ad--sidebar" style="position:sticky;top:88px" aria-hidden="true">300 × 600 — Sidebar Ad</div>
+      </aside>
+    </div>
+
+    <!-- AD UNIT: in-content rectangle 336x280 -->
+    <div class="ad-wrap"><div class="ad-placeholder ad--rect" aria-hidden="true">336 × 280 — In-Content Ad</div></div>
+
+    <section class="section--tight" aria-labelledby="faq-heading">
+      <h2 id="faq-heading" style="font-family:var(--font-head);font-size:26px;font-weight:700;margin-bottom:24px">Compound Interest FAQ</h2>
+      <div>
+        <div class="faq-item"><button class="faq-question" aria-expanded="false">What is compound interest?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">Compound interest means you earn interest on your interest — not just on the original deposit. As your balance grows from interest, future interest calculations are based on that larger balance, creating exponential growth over time.</div></div></div>
+        <div class="faq-item"><button class="faq-question" aria-expanded="false">How is compound interest calculated?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">Formula: A = P(1 + r/n)^(nt), where A = final amount, P = principal, r = annual interest rate as a decimal, n = compounding periods per year, t = years. With monthly contributions, an annuity factor is added. Our calculator handles both.</div></div></div>
+        <div class="faq-item"><button class="faq-question" aria-expanded="false">What is the Rule of 72?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">Divide 72 by your annual interest rate to estimate how many years until your money doubles. At 6%, money doubles in ~12 years. At 8%, ~9 years. At 10%, ~7.2 years. It's a quick mental check — this calculator gives you the precise figure.</div></div></div>
+        <div class="faq-item"><button class="faq-question" aria-expanded="false">Does compounding frequency matter much?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">Somewhat. Daily compounding produces slightly more than monthly, which produces slightly more than annually — but the differences are small. At 5% APR, $10,000 over 10 years: annually = $16,289, monthly = $16,470, daily = $16,487. The rate matters far more than the frequency.</div></div></div>
+        <div class="faq-item"><button class="faq-question" aria-expanded="false">What return rate should I use for stock investments?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">The S&P 500 has averaged ~10% annually before inflation, or ~7% after. Financial planners often use 6–7% for conservative long-term projections. Remember: past performance doesn't guarantee future results. For short-term goals, use your actual HYSA rate instead.</div></div></div>
+      </div>
+    </section>
+
+    <!-- AD UNIT: footer banner 728x90 -->
+    <div class="ad-wrap"><div class="ad-placeholder ad--footer" aria-hidden="true">728 × 90 — Footer Banner Ad</div></div>
+  </div>
+</main>
+
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__inner">
+      <div class="footer__brand"><a href="index.html" class="nav__logo" style="display:inline-flex"><span class="nav__logo-mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M8 3v10" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span>ClearCalc</a><p>Free financial calculators for budgeting, savings, loans, and investment planning.</p></div>
+      <div class="footer__col"><h4>Calculators</h4><ul><li><a href="budget-calculator.html">Budget Calculator</a></li><li><a href="savings-goal-calculator.html">Savings Goal</a></li><li><a href="loan-calculator.html">Loan Calculator</a></li><li><a href="compound-interest-calculator.html">Compound Interest</a></li></ul></div>
+      <div class="footer__col"><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer__col"><h4>Legal</h4><ul><li><a href="privacy-policy.html">Privacy Policy</a></li></ul></div>
+    </div>
+    <div class="footer__bottom"><span>© 2025 ClearCalc. Not financial advice.</span><span><a href="privacy-policy.html">Privacy</a> · <a href="about.html">About</a></span></div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/compound.js" defer></script>
+</body>
+</html>
